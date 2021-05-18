@@ -7,7 +7,7 @@ This is an API used to marge the various microservices domain that make up the a
 ### Requirements
 
 ## Installation and Usage
-The application is a microservice of [Sugo-code] (https://github.com/sugo-code), it requires the installation of the other microservices for correct operation
+The application is a microservice of [Sugo-code](https://github.com/sugo-code), it requires the installation of the other microservices for correct operation
 
 ### Installation
 
